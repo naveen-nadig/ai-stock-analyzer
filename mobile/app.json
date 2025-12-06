@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "ai-stock-analyzer-mobile",
+    "slug": "ai-stock-analyzer-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android", "web"]
+  }
+}
